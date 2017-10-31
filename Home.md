@@ -1,1 +1,1 @@
-Welcome to the TelegramBots wiki!
+Welcome to the TelegramBots wiki! [[test test|test-test]]
